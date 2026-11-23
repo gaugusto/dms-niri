@@ -258,8 +258,8 @@
   "launcherStyle": "full",
   "currentThemeCategory": "registry",
   "currentThemeName": "custom",
-  "matugenSpec": "dms",
-  "customThemeFile": "/home/gaugusto/.config/dms/themes/tokyoNight/theme.json",
+  "matugenSpec": "2021",
+  "customThemeFile": "/home/gaugusto/.config/dms/themes/catppuccin/theme.json",
   "registryThemeVariants": {
     "catppuccin": {
       "dark": {
@@ -311,5 +311,6 @@
     }
   },
   "desktopContextMenu": "off",
-  "textRenderType": 0
+  "textRenderType": 0,
+  "matugenSourceMode": "dominant"
 }
