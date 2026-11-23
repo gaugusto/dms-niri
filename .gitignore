@@ -12,3 +12,8 @@ herdr-app/.config/herdr-app/*
 !herdr-app/.config/herdr-app/themes/
 !herdr-app/.config/herdr-app/layouts/
 herdr-app/.config/herdr-app/layouts/.state
+
+# cores geradas pelo DMS (matugen) — mudam a cada troca de tema/wallpaper
+alacritty/.config/alacritty/dank-theme.toml
+dms/.config/dms/firefox.css
+niri/.config/niri/dms/colors.kdl
