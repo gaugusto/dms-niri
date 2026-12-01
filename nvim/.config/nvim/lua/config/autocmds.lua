@@ -8,6 +8,6 @@ vim.api.nvim_create_autocmd("BufWritePre", {
     vim.cmd("1,$sort i")
 
     -- Restaura a posição do cursor
-    pcall(vim.api.nvim_win_get_cursor, 0, cursor_pos)
+    pcall(vim.api.nvim_win_set_cursor, 0, cursor_pos)
   end,
 })

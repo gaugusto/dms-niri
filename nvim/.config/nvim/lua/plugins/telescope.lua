@@ -4,7 +4,7 @@ return {
   config = function()
     local builtin = require("telescope.builtin")
 
-    -- (Por padrão, a tecla <leader> no Neovim é a Barra de Espaço ou a Barra "/")
+    -- (O <leader> padrão do Neovim é "\", mas nesta config ele foi definido como Espaço em lua/config/keybinds.lua)
     vim.keymap.set("n", "<leader>ff", builtin.find_files, { desc = "Buscar Arquivos" })
     vim.keymap.set("n", "<leader>fg", builtin.live_grep, { desc = "Buscar Texto no Projeto" })
     vim.keymap.set("n", "<leader>fb", builtin.buffers, { desc = "Listar Buffers Abertos" })

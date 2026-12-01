@@ -4,5 +4,8 @@
     "noTrigger": false,
     "providers": [],
     "trigger": "\\"
+  },
+  "dankKDEConnect": {
+    "enabled": true
   }
 }

@@ -26,7 +26,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
     vim.keymap.set("n", "K", vim.lsp.buf.hover, opts)
 
     -- Formatação de Código (Formata o arquivo atual usando o LSP)
-    vim.keymap.set("n", "<space>f", function()
+    vim.keymap.set("n", "<leader>lf", function()
       vim.lsp.buf.format { async = true }
     end, opts)
   end,

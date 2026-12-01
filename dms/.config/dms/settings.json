@@ -84,41 +84,46 @@
       ],
       "showOnLastDisplay": true,
       "leftWidgets": [
-        "workspaceSwitcher",
         {
-          "id": "music",
-          "enabled": true
-        },
-        {
-          "id": "clock",
-          "enabled": true
-        },
-        {
-          "id": "weather",
+          "id": "workspaceSwitcher",
           "enabled": true
         }
       ],
       "centerWidgets": [
         {
           "id": "music",
-          "enabled": false
+          "enabled": true
         },
         {
           "id": "clock",
-          "enabled": false
+          "enabled": true
         },
         {
           "id": "weather",
-          "enabled": false
+          "enabled": true
         }
       ],
       "rightWidgets": [
-        "systemTray",
-        "clipboard",
-        "cpuUsage",
-        "notificationButton",
-        "battery",
-        "controlCenterButton"
+        {
+          "id": "systemTray",
+          "enabled": true
+        },
+        {
+          "id": "clipboard",
+          "enabled": true
+        },
+        {
+          "id": "notificationButton",
+          "enabled": true
+        },
+        {
+          "id": "battery",
+          "enabled": true
+        },
+        {
+          "id": "controlCenterButton",
+          "enabled": true
+        }
       ],
       "spacing": 4,
       "innerPadding": 2,
@@ -126,8 +131,8 @@
       "transparency": 1,
       "widgetTransparency": 1,
       "squareCorners": false,
-      "noBackground": true,
-      "gothCornersEnabled": false,
+      "noBackground": false,
+      "gothCornersEnabled": true,
       "gothCornerRadiusOverride": false,
       "gothCornerRadiusValue": 12,
       "borderEnabled": false,
@@ -149,9 +154,9 @@
       "islandPlacement": "edge",
       "islandNotch": false,
       "islandInteractionMode": "hybrid",
-      "attachToScreenEdge": false,
-      "barLengthMode": "fit",
-      "widgetStyle": "pills",
+      "attachToScreenEdge": true,
+      "barLengthMode": "percent",
+      "widgetStyle": "flat",
       "maximizeWidgetIcons": false,
       "islandHighContrast": false,
       "islandHomeClockDisplay": "both",
@@ -165,7 +170,8 @@
       "maximizeWidgetText": false,
       "hoverPopouts": false,
       "barInsetPadding": -1,
-      "barLengthPercent": 50
+      "barLengthPercent": 50,
+      "widgetOutlineEnabled": false
     },
     {
       "id": "dot1793220737987",
