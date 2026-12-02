@@ -105,6 +105,10 @@
       ],
       "rightWidgets": [
         {
+          "id": "cpuUsage",
+          "enabled": true
+        },
+        {
           "id": "systemTray",
           "enabled": true
         },
