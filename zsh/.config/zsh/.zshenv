@@ -19,6 +19,9 @@ elif command -v batcat >/dev/null 2>&1; then
   export MANPAGER="batcat -l man -p"
 fi
 
+# bat theme that uses the terminal palette (follows matugen)
+export BAT_THEME="ansi"
+
 # ---------- GPG ----------
 export GPG_TTY=$(tty)
 

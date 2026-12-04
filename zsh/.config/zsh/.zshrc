@@ -53,6 +53,11 @@ compinit -d "$XDG_CACHE_HOME/zsh/zcompdump"
 # Enable interactive completion menu selection
 zstyle ':completion:*' menu select
 
+# Colorize completion list using LS_COLORS and group results with headers
+zstyle ':completion:*' list-colors ${(s.:.)LS_COLORS}
+zstyle ':completion:*:descriptions' format '%F{blue}-- %d --%f'
+zstyle ':completion:*' group-name ''
+
 # Make completion case-insensitive
 # Example: "doc" can complete to "Documents"
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'  # lowercase input matches upper and lower

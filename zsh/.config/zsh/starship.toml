@@ -1,12 +1,18 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
-add_newline = false
+# Cores usam a paleta ANSI do terminal (gerada pelo matugen no dank-theme.toml),
+# então o prompt acompanha o tema automaticamente.
+# Obs.: "purple" (magenta normal) costuma ser muito escuro nesse tema; use "bright-purple".
 
-format = "$directory$os$git_branch$git_status$nodejs$rust$golang$php $character"
+add_newline = true
+
+format = """
+$os$directory$git_branch$git_status$python$nodejs$rust$golang$php$cmd_duration
+$character"""
 
 [os]
 disabled = false
-format = "[$symbol](#E95420) "
+format = "[$symbol](bold blue) "
 
 [os.symbols]
 Ubuntu = "󰕈"
@@ -14,13 +20,14 @@ Arch   = "󰣇"
 Macos  = ""
 
 [directory]
-format            = "[$path](cyan) "
+format            = "[$path](bold cyan)[$read_only](red) "
+read_only         = " 󰌾"
 truncation_length = 4
 truncate_to_repo  = true
 
 [git_branch]
-symbol = ""
-format = "[$symbol $branch](bold purple) "
+symbol = ""
+format = "[$symbol $branch](bold bright-purple) "
 
 [git_status]
 format     = "($ahead_behind$staged$modified$untracked$deleted$conflicted)"
@@ -32,6 +39,13 @@ modified   = "[●$count ](bold yellow)"
 untracked  = "[?$count ](bold white)"
 deleted    = "[✘$count ](bold red)"
 conflicted = "[⚡$count ](bold red)"
+
+# Só aparece com um virtualenv ativo
+[python]
+symbol = ""
+format = "[$symbol( $virtualenv)](yellow) "
+detect_extensions = []
+detect_files      = []
 
 [nodejs]
 symbol = ""
@@ -47,10 +61,13 @@ format = "[$symbol $version](cyan) "
 
 [php]
 symbol = ""
-format = "[$symbol $version](purple) "
+format = "[$symbol $version](bright-purple) "
+
+[cmd_duration]
+min_time = 2000
+format   = "[ $duration](bright-black) "
 
 [character]
-success_symbol = "[❯](green)"
-error_symbol   = "[❯](red)"
-vimcmd_symbol  = "[❮](blue)"
-
+success_symbol = "[❯](bold green)"
+error_symbol   = "[❯](bold red)"
+vimcmd_symbol  = "[❮](bold blue)"

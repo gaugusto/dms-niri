@@ -1,8 +1,8 @@
 # Better ls
-alias ls="eza -lh --group-directories-first --icons=always"
+alias ls="eza --group-directories-first --icons=always"
 
 # Detailed listing
-alias ll='eza -lh --icons --git'
+alias ll='eza -lh --group-directories-first --icons --git'
 
 # Detailed listing including hidden files
 alias la='eza -lah --icons --git'

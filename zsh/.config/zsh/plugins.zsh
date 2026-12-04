@@ -23,6 +23,11 @@ zplugin-update() {
   done
 }
 
+# Visual tweaks (ANSI colors, follow the terminal theme)
+ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE='fg=8'
+HISTORY_SUBSTRING_SEARCH_HIGHLIGHT_FOUND='bg=8,fg=green,bold'
+HISTORY_SUBSTRING_SEARCH_HIGHLIGHT_NOT_FOUND='bg=8,fg=red,bold'
+
 _zplugin_load zsh-users zsh-autosuggestions
 _zplugin_load zsh-users zsh-history-substring-search
 _zplugin_load jeffreytse zsh-vi-mode
