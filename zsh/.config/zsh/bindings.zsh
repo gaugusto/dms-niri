@@ -24,6 +24,9 @@ zvm_after_init() {
   # Ctrl+F -> fzf file picker (no hidden files)
   bindkey '^F' _fzf_file_no_hidden
 
+  # Ctrl+R -> fzf history search (zvm overrides the binding set by fzf's key-bindings.zsh)
+  bindkey '^R' fzf-history-widget
+
   # Ctrl+\ -> toggle autosuggestions (useful for screen recordings)
   bindkey '^\' autosuggest-toggle
 
