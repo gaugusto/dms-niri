@@ -87,9 +87,7 @@
         {
           "id": "workspaceSwitcher",
           "enabled": true
-        }
-      ],
-      "centerWidgets": [
+        },
         {
           "id": "music",
           "enabled": true
@@ -103,6 +101,7 @@
           "enabled": true
         }
       ],
+      "centerWidgets": [],
       "rightWidgets": [
         {
           "id": "cpuUsage",
@@ -159,7 +158,7 @@
       "islandNotch": false,
       "islandInteractionMode": "hybrid",
       "attachToScreenEdge": false,
-      "barLengthMode": "full",
+      "barLengthMode": "fit",
       "widgetStyle": "flat",
       "maximizeWidgetIcons": false,
       "islandHighContrast": false,
