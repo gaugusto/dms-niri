@@ -269,14 +269,15 @@
   "currentThemeCategory": "registry",
   "currentThemeName": "custom",
   "matugenSpec": "2021",
-  "customThemeFile": "/home/gaugusto/.config/dms/themes/catppuccin/theme.json",
+  "customThemeFile": "/home/gaugusto/.config/dms/themes/tokyoNightDark/theme.json",
   "registryThemeVariants": {
     "catppuccin": {
       "dark": {
         "flavor": "mocha",
-        "accent": "blue"
+        "accent": "mauve"
       }
-    }
+    },
+    "rosePine": "moon"
   },
   "cursorSettings": {
     "theme": "Qogir-Manjaro-Light",
@@ -306,7 +307,7 @@
   "batteryLockTimeout": 300,
   "batteryMonitorTimeout": 180,
   "batteryPostLockMonitorTimeout": 60,
-  "matugenScheme": "scheme-tonal-spot",
+  "matugenScheme": "scheme-neutral",
   "blurLayerOutlineOpacity": 0,
   "iconThemeDark": "Qogir",
   "barInsetPaddingSyncAll": false,
@@ -322,5 +323,5 @@
   },
   "desktopContextMenu": "off",
   "textRenderType": 0,
-  "matugenSourceMode": "dominant"
+  "matugenSourceMode": "saturation"
 }
