@@ -265,10 +265,10 @@
     }
   },
   "launcherStyle": "full",
-  "currentThemeCategory": "registry",
+  "currentThemeCategory": "custom",
   "currentThemeName": "custom",
   "matugenSpec": "2021",
-  "customThemeFile": "/home/gaugusto/.config/dms/themes/tokyoNightDark/theme.json",
+  "customThemeFile": "/home/gaugusto/.config/dms/themes/tokyoNightMidnight/theme.json",
   "registryThemeVariants": {
     "catppuccin": {
       "dark": {
@@ -322,5 +322,5 @@
   },
   "desktopContextMenu": "off",
   "textRenderType": 0,
-  "matugenSourceMode": "saturation"
+  "matugenSourceMode": "dominant"
 }

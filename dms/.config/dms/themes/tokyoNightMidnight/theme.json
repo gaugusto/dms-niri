@@ -1,0 +1,128 @@
+{
+  "id": "tokyoNightMidnight",
+  "name": "Tokyo Night Midnight",
+  "version": "1.0.0",
+  "author": "Custom (based on Tokyo Night by Dux Labs)",
+  "description": "Tokyo Night on near-black (OLED friendly) with the original neon accents",
+  "dark": {
+    "primary": "#7aa2f7",
+    "primaryText": "#0a0a0f",
+    "primaryContainer": "#7dcfff",
+    "secondary": "#bb9af7",
+    "surface": "#0f0f14",
+    "surfaceText": "#73daca",
+    "surfaceVariant": "#1a1b26",
+    "surfaceVariantText": "#c0caf5",
+    "surfaceTint": "#7aa2f7",
+    "background": "#000000",
+    "backgroundText": "#d5d6db",
+    "outline": "#565f89",
+    "surfaceContainer": "#16161e",
+    "surfaceContainerHigh": "#24283b",
+    "error": "#f7768e",
+    "warning": "#ff9e64",
+    "info": "#7dcfff"
+  },
+  "light": {
+    "primary": "#1f4fa8",
+    "primaryText": "#ffffff",
+    "primaryContainer": "#005f80",
+    "secondary": "#6e35c4",
+    "surface": "#f4f5f8",
+    "surfaceText": "#1d5c52",
+    "surfaceVariant": "#e1e3ec",
+    "surfaceVariantText": "#16161e",
+    "surfaceTint": "#1f4fa8",
+    "background": "#ffffff",
+    "backgroundText": "#16161e",
+    "outline": "#5a6088",
+    "surfaceContainer": "#ebecf2",
+    "surfaceContainerHigh": "#d6d9e6",
+    "error": "#b8163f",
+    "warning": "#8a4200",
+    "info": "#005f80"
+  },
+  "wcag": {
+    "level": "AA",
+    "dark": {
+      "level": "AAA",
+      "minRatio": 6.8,
+      "worstPair": [
+        "error",
+        "surfaceContainer"
+      ],
+      "body": {
+        "level": "AAA",
+        "minRatio": 8.75,
+        "worstPair": [
+          "surfaceText",
+          "surfaceContainerHigh"
+        ]
+      },
+      "accent": {
+        "level": "AAA",
+        "minRatio": 7.14,
+        "worstPair": [
+          "primary",
+          "surfaceContainer"
+        ]
+      },
+      "nonText": {
+        "level": "AAA",
+        "minRatio": 6.8,
+        "worstPair": [
+          "error",
+          "surfaceContainer"
+        ]
+      },
+      "breakdown": [
+        {
+          "name": "Dark",
+          "mode": "dark",
+          "level": "AAA",
+          "bodyLevel": "AAA"
+        }
+      ]
+    },
+    "light": {
+      "level": "AA",
+      "minRatio": 5.52,
+      "worstPair": [
+        "surfaceText",
+        "surfaceContainerHigh"
+      ],
+      "body": {
+        "level": "AA",
+        "minRatio": 5.52,
+        "worstPair": [
+          "surfaceText",
+          "surfaceContainerHigh"
+        ]
+      },
+      "accent": {
+        "level": "AA",
+        "minRatio": 6.0,
+        "worstPair": [
+          "secondary",
+          "surfaceContainer"
+        ]
+      },
+      "nonText": {
+        "level": "AAA",
+        "minRatio": 5.52,
+        "worstPair": [
+          "error",
+          "surfaceContainer"
+        ]
+      },
+      "breakdown": [
+        {
+          "name": "Light",
+          "mode": "light",
+          "level": "AA",
+          "bodyLevel": "AA"
+        }
+      ]
+    }
+  }
+}

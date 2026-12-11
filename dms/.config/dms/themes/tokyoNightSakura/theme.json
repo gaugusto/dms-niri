@@ -1,0 +1,128 @@
+{
+  "id": "tokyoNightSakura",
+  "name": "Tokyo Night Sakura",
+  "version": "1.0.0",
+  "author": "Custom (based on Tokyo Night by Dux Labs)",
+  "description": "Tokyo Night with cherry-blossom pink as the main accent and lavender highlights",
+  "dark": {
+    "primary": "#f7a8c8",
+    "primaryText": "#1a1b26",
+    "primaryContainer": "#ff7eb6",
+    "secondary": "#bb9af7",
+    "surface": "#1d1b29",
+    "surfaceText": "#f0c4d8",
+    "surfaceVariant": "#302d44",
+    "surfaceVariantText": "#cfcbe0",
+    "surfaceTint": "#f7a8c8",
+    "background": "#17161f",
+    "backgroundText": "#dcd8e8",
+    "outline": "#857ea3",
+    "surfaceContainer": "#2a2738",
+    "surfaceContainerHigh": "#3d3953",
+    "error": "#ff6b6b",
+    "warning": "#ffb86c",
+    "info": "#7dcfff"
+  },
+  "light": {
+    "primary": "#a8306a",
+    "primaryText": "#fdf3f7",
+    "primaryContainer": "#d6408a",
+    "secondary": "#6c3fc4",
+    "surface": "#f3e9ef",
+    "surfaceText": "#7a2552",
+    "surfaceVariant": "#e6d8e2",
+    "surfaceVariantText": "#2a2233",
+    "surfaceTint": "#a8306a",
+    "background": "#ecdfe7",
+    "backgroundText": "#2a2233",
+    "outline": "#8a6e85",
+    "surfaceContainer": "#f8f0f4",
+    "surfaceContainerHigh": "#dccbd7",
+    "error": "#b3261e",
+    "warning": "#8f4700",
+    "info": "#00648a"
+  },
+  "wcag": {
+    "level": "AA",
+    "dark": {
+      "level": "AA",
+      "minRatio": 6.28,
+      "worstPair": [
+        "secondary",
+        "surfaceContainer"
+      ],
+      "body": {
+        "level": "AA",
+        "minRatio": 6.95,
+        "worstPair": [
+          "surfaceVariantText",
+          "surfaceContainerHigh"
+        ]
+      },
+      "accent": {
+        "level": "AA",
+        "minRatio": 6.28,
+        "worstPair": [
+          "secondary",
+          "surfaceContainer"
+        ]
+      },
+      "nonText": {
+        "level": "AAA",
+        "minRatio": 5.23,
+        "worstPair": [
+          "error",
+          "surfaceContainer"
+        ]
+      },
+      "breakdown": [
+        {
+          "name": "Dark",
+          "mode": "dark",
+          "level": "AA",
+          "bodyLevel": "AA"
+        }
+      ]
+    },
+    "light": {
+      "level": "AA",
+      "minRatio": 4.94,
+      "worstPair": [
+        "primary",
+        "background"
+      ],
+      "body": {
+        "level": "AA",
+        "minRatio": 6.13,
+        "worstPair": [
+          "surfaceText",
+          "surfaceContainerHigh"
+        ]
+      },
+      "accent": {
+        "level": "AA",
+        "minRatio": 4.94,
+        "worstPair": [
+          "primary",
+          "background"
+        ]
+      },
+      "nonText": {
+        "level": "AAA",
+        "minRatio": 5.07,
+        "worstPair": [
+          "error",
+          "background"
+        ]
+      },
+      "breakdown": [
+        {
+          "name": "Light",
+          "mode": "light",
+          "level": "AA",
+          "bodyLevel": "AA"
+        }
+      ]
+    }
+  }
+}
